@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+.env
+.streamlit/secrets.toml
+*.csv
+*.xlsx
+*.xls
+data/
+dataset/
+raw_data/
